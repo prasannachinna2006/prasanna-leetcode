@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0202-happy-number) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0049-group-anagrams) |
+| [0066-plus-one](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/prasannachinna2006/prasanna-leetcode/tree/master/0238-product-of-array-except-self) |
